@@ -1,0 +1,6 @@
+PyMuPDF==1.28.2
+numpy==2.5.5
+requests==2.34.2
+onnxruntime==1.32.0
+tokenizers==0.23.3
+playwright==1.66.0
